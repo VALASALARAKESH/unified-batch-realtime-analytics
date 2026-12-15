@@ -1,0 +1,15 @@
+{
+  "metric_id": "payment_success_rate",
+  "owner": "payments-analytics (example team)",
+  "description": "Percentage of eligible payment attempts with SUCCESS status",
+  "grain": ["merchant_id", "payment_method", "country"],
+  "time_grain": "UTC calendar hour of attempt creation",
+  "versions": {
+    "2.1.0": {"eligible_statuses": ["SUCCESS", "FAILED", "PENDING"], "success_status": "SUCCESS"},
+    "3.0.0": {"eligible_statuses": ["SUCCESS", "FAILED"], "success_status": "SUCCESS"}
+  },
+  "unit": "percent",
+  "zero_denominator": "null",
+  "freshness_targets": {"streaming_seconds": 60, "batch_seconds": 3600},
+  "completeness_target": 0.995
+}

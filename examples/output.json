@@ -1,0 +1,160 @@
+{
+  "2.1.0": {
+    "streaming_early": [
+      {
+        "metric_id": "payment_success_rate",
+        "version": "2.1.0",
+        "window_start": "2026-01-15T10:00:00+00:00",
+        "merchant_id": "demo-merchant",
+        "payment_method": "CARD",
+        "country": "IN",
+        "numerator": 3,
+        "denominator": 5,
+        "value": "60.00",
+        "as_of": "2026-01-15T10:30:00Z",
+        "computation_path": "streaming",
+        "publication_status": "provisional",
+        "completeness": "unknown"
+      }
+    ],
+    "batch_later": [
+      {
+        "metric_id": "payment_success_rate",
+        "version": "2.1.0",
+        "window_start": "2026-01-15T10:00:00+00:00",
+        "merchant_id": "demo-merchant",
+        "payment_method": "CARD",
+        "country": "IN",
+        "numerator": 4,
+        "denominator": 6,
+        "value": "66.67",
+        "as_of": "2026-01-15T11:30:00Z",
+        "computation_path": "batch",
+        "publication_status": "batch_candidate",
+        "completeness": "unknown"
+      }
+    ],
+    "streaming_caught_up": [
+      {
+        "metric_id": "payment_success_rate",
+        "version": "2.1.0",
+        "window_start": "2026-01-15T10:00:00+00:00",
+        "merchant_id": "demo-merchant",
+        "payment_method": "CARD",
+        "country": "IN",
+        "numerator": 4,
+        "denominator": 6,
+        "value": "66.67",
+        "as_of": "2026-01-15T11:30:00Z",
+        "computation_path": "streaming",
+        "publication_status": "provisional",
+        "completeness": "unknown"
+      }
+    ],
+    "early_comparison": [
+      {
+        "key": [
+          "payment_success_rate",
+          "2.1.0",
+          "2026-01-15T10:00:00+00:00",
+          "demo-merchant",
+          "CARD",
+          "IN"
+        ],
+        "status": "different_cutoff"
+      }
+    ],
+    "aligned_comparison": [
+      {
+        "key": [
+          "payment_success_rate",
+          "2.1.0",
+          "2026-01-15T10:00:00+00:00",
+          "demo-merchant",
+          "CARD",
+          "IN"
+        ],
+        "status": "match"
+      }
+    ]
+  },
+  "3.0.0": {
+    "streaming_early": [
+      {
+        "metric_id": "payment_success_rate",
+        "version": "3.0.0",
+        "window_start": "2026-01-15T10:00:00+00:00",
+        "merchant_id": "demo-merchant",
+        "payment_method": "CARD",
+        "country": "IN",
+        "numerator": 3,
+        "denominator": 4,
+        "value": "75.00",
+        "as_of": "2026-01-15T10:30:00Z",
+        "computation_path": "streaming",
+        "publication_status": "provisional",
+        "completeness": "unknown"
+      }
+    ],
+    "batch_later": [
+      {
+        "metric_id": "payment_success_rate",
+        "version": "3.0.0",
+        "window_start": "2026-01-15T10:00:00+00:00",
+        "merchant_id": "demo-merchant",
+        "payment_method": "CARD",
+        "country": "IN",
+        "numerator": 4,
+        "denominator": 6,
+        "value": "66.67",
+        "as_of": "2026-01-15T11:30:00Z",
+        "computation_path": "batch",
+        "publication_status": "batch_candidate",
+        "completeness": "unknown"
+      }
+    ],
+    "streaming_caught_up": [
+      {
+        "metric_id": "payment_success_rate",
+        "version": "3.0.0",
+        "window_start": "2026-01-15T10:00:00+00:00",
+        "merchant_id": "demo-merchant",
+        "payment_method": "CARD",
+        "country": "IN",
+        "numerator": 4,
+        "denominator": 6,
+        "value": "66.67",
+        "as_of": "2026-01-15T11:30:00Z",
+        "computation_path": "streaming",
+        "publication_status": "provisional",
+        "completeness": "unknown"
+      }
+    ],
+    "early_comparison": [
+      {
+        "key": [
+          "payment_success_rate",
+          "3.0.0",
+          "2026-01-15T10:00:00+00:00",
+          "demo-merchant",
+          "CARD",
+          "IN"
+        ],
+        "status": "different_cutoff"
+      }
+    ],
+    "aligned_comparison": [
+      {
+        "key": [
+          "payment_success_rate",
+          "3.0.0",
+          "2026-01-15T10:00:00+00:00",
+          "demo-merchant",
+          "CARD",
+          "IN"
+        ],
+        "status": "match"
+      }
+    ]
+  }
+}

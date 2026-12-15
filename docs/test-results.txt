@@ -1,0 +1,18 @@
+test_aligned (test_metrics.Tests.test_aligned) ... ok
+test_bad_status (test_metrics.Tests.test_bad_status) ... ok
+test_conflict (test_metrics.Tests.test_conflict) ... ok
+test_cutoff (test_metrics.Tests.test_cutoff) ... ok
+test_dedup (test_metrics.Tests.test_dedup) ... ok
+test_drift (test_metrics.Tests.test_drift) ... ok
+test_late_revision (test_metrics.Tests.test_late_revision) ... ok
+test_missing_field (test_metrics.Tests.test_missing_field) ... ok
+test_order_independent (test_metrics.Tests.test_order_independent) ... ok
+test_sql_components (test_metrics.Tests.test_sql_components) ... ok
+test_v2_early (test_metrics.Tests.test_v2_early) ... ok
+test_v3_early (test_metrics.Tests.test_v3_early) ... ok
+test_zero_denominator (test_metrics.Tests.test_zero_denominator) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.006s
+
+OK

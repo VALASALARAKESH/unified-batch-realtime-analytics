@@ -1,0 +1,14 @@
+{
+  "dataset": "payment_attempts_canonical",
+  "contract_version": "1.0.0",
+  "owner": "payments-platform (example team)",
+  "required_fields": ["attempt_id", "merchant_id", "payment_method", "country", "created_at", "observed_at", "status"],
+  "status_values": ["SUCCESS", "FAILED", "PENDING"],
+  "grain": "one current row per logical payment attempt as of publication cutoff",
+  "timestamps": "UTC ISO-8601; created_at <= observed_at",
+  "update_policy": "latest observed_at wins; identical retries ignored; conflicting same observation rejected; identity dimensions immutable",
+  "breaking_change_policy": "block incompatible publication; require versioned migration and consumer sign-off",
+  "completeness_target": 0.995,
+  "completeness_basis": "independently reconciled source manifest; unknown without manifest",
+  "freshness_seconds": 3600
+}
